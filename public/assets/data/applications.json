@@ -25,5 +25,14 @@
     "properties": {
       "isHobby": true
     }
+  },
+  {
+    "id": "gathergate",
+    "name": "GatherGate",
+    "summary": "Self-hosted client document checklist, deterministic validator, and auto-chaser built on Hono and Node.js SQLite",
+    "url": "https://github.com/FAAS19/gathergate",
+    "properties": {
+      "isHobby": false
+    }
   }
 ]
