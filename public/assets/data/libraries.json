@@ -10,5 +10,11 @@
     "name": "Hono Storage",
     "summary": "A storage helper for Hono. Support disk, memory, S3, etc.",
     "url": "https://github.com/sor4chi/hono-storage"
+  },
+  {
+    "id": "webdecoy-hono",
+    "name": "WebDecoy for Hono",
+    "summary": "Middleware for Hono with tripwires, rate limits and other local rules. Starts in monitor mode.",
+    "url": "https://github.com/WebDecoy/node/tree/main/packages/hono"
   }
 ]
