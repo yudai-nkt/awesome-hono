@@ -10,5 +10,11 @@
     "name": "Hono Storage",
     "summary": "A storage helper for Hono. Support disk, memory, S3, etc.",
     "url": "https://github.com/sor4chi/hono-storage"
+  },
+  {
+    "id": "rolebook",
+    "name": "Rolebook",
+    "summary": "TypeScript middleware for checking roles, resource permissions and conditions on Hono routes.",
+    "url": "https://rolebook.dev/docs/hono"
   }
 ]
