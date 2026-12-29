@@ -10,5 +10,23 @@
     "name": "Hono Storage",
     "summary": "A storage helper for Hono. Support disk, memory, S3, etc.",
     "url": "https://github.com/sor4chi/hono-storage"
+  },
+  {
+    "id": "google-auth-edge",
+    "name": "google-auth-edge",
+    "summary": "Zero-dependency Web Crypto Google Cloud OAuth2, Cloud Run OIDC, and multi-project Firebase ID token and session cookie auth for Hono on edge runtimes.",
+    "url": "https://github.com/andyleeboo/google-auth-edge"
+  },
+  {
+    "id": "apple-auth-edge",
+    "name": "apple-auth-edge",
+    "summary": "Zero-dependency Web Crypto Apple APNs, App Store Connect, StoreKit 2 JWS (pinned Apple Root CA-G3 x5c), and Sign in with Apple auth for Hono on edge runtimes.",
+    "url": "https://github.com/andyleeboo/apple-auth-edge"
+  },
+  {
+    "id": "fcm-edge",
+    "name": "fcm-edge",
+    "summary": "Edge-native Firebase Cloud Messaging HTTP v1 client with KV token caching, bounded-concurrency batch sends, and stale-token classification.",
+    "url": "https://github.com/andyleeboo/fcm-edge"
   }
 ]
